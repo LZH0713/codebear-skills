@@ -5,8 +5,32 @@ description: 通过妙手ERP (erp.91miaoshou.com) 自动化向Temu全托管店�
 
 # 妙手ERP Temu全托管上品自动化
 
-通过浏览器自动化在妙手ERP完成 Temu全托管商品的上品（编辑→检测→保存→发布→核价跟踪）。
-用户负责登录；登录后所有操作可自动化。
+两条路径（**默认走①批量流水线**，UI手工流程②仅用于手工产品认领/死链修复等特殊场景）：
+① **ms-system桥接流水线**（v10起，现状v17）：`C:\Users\LY\Desktop\Temu\ms-system\`——server.ps1本地服务(:8765) + bridge.js页内worker，全自动 批量采集→入队→翻译→改写→发布→核价。
+② **浏览器UI编辑弹窗流程**（v1-v5）：单只40-60次操作，见"表单填写要点"章节。
+登录已可全自动（v15）：凭据填入+AI截图读图形验证码，不再需要用户手动登录。
+
+## 当前标准流程（v17现状，①路径全貌）
+
+```
+采集: 产品采集→关键词采集→选1688→价格0.5~8→采集条数50→开始选品
+      →逐页扫描勾选(销量≥100或复购≥20% + 功能词FUNC过滤 + 排儿童/男袜
+        + 剥"已采集"徽标后再匹配箱内标题去重) →"采集并自动认领"入Temu采集箱
+入队: API拉采集箱全量→差集出新gid(排除已发布25+N只/婴儿/篮球等) →POST /api/queue/add
+      (队列项可选字段: titleEn人工标题 / keepOverride指定保留色 / price定价覆盖 / shopId目标店铺)
+服务: server.ps1 后台运行(:8765)——队列状态机 ready→assigned→enriching→translating→submitting→publishing→polling→success/fail/needs_template
+worker: 登录态妙手页注入 bridge.js(script元素方式,token刷新旧链退出,并发护栏MAX_CONCURRENT=3)循环领任务:
+  1. 详情 getCollectItemInfo(detailId) → info + productAttributeRules(类目属性规则)
+  2. 图片翻译 HIMI gpt-image-2图生图: 去中文/水印/角标/外部URL/二维码/平台logo(≤12张,≥5张可用,9min超时)
+  3. 改写:
+     - 标题 buildTitleEn: 中文源清洗敏感词→特征词映射(~90词)→人群/品类/卖点排序→英文敏感词过滤(titleEn字段可人工覆盖)
+     - 属性: cid=28290固定SOCKS_ATTRS模板 / 其他类目通用填充器(读productAttributeRules匹配最小安全集) / 13019书立BOOK_END_ATTRS
+     - SKU: skuKey哈希匹配保留1-2色(黑/白优先,EN名去重) / 尺寸长宽高兜底 / 无规格商品造规格 / skuMap键重建
+  4. 保存 saveSiteCollectItemInfo(报错→类目自动对齐: 改挂28290+CAT28290_TPL重试) → saveShopCollectItemInfo
+  5. 发布 saveMoveCollectTask(极简: detailIds[0]+shopIds[0], LP mirror=19218864)
+  6. 核价轮询 searchMoveCollectList 6分钟; 超时→用success列表核实后手动/api/bridge/done订正(假超时常见)
+收尾: 全量核对发布记录API→订正队列→汇总(成本/供货价/Temu产品ID)
+```
 
 ## 核心业务规则（用户指定，必须遵守）
 
@@ -446,7 +470,7 @@ description: 通过妙手ERP (erp.91miaoshou.com) 自动化向Temu全托管店�
 - 输出1254x1254 PNG；URL清单即翻译完成即用（img.himi.site保留期有限，及时回填）
 - 翻译图备份目录：`C:\Users\LY\Desktop\Temu\translated-images\`
 
-**每只袜子标准流水线**（约40-60次浏览器操作）：
+**每只袜子标准流水线**（约40-60次浏览器操作；⚠️ v10起已被ms-system桥接流水线取代，仅死链修复/手工产品等特殊场景参考）：
 1. 采集箱搜货源ID→编辑（合并模式）
 2. 类别&属性：护理说明=机洗（label span→容器jx-select坐标→cua.click→getByRole option）、成分添加→聚酯纤维(涤纶)Polyester→100（原生setter）、织造=针织(含钩织、毛织面料)、材质=聚酯纤维(涤纶）(全角右括号)、季节=四季、面料纹理1=光面（联动克重必填→200 g/㎡）
 3. 产品信息：英语标题（英文卖点堆砌≤250，**跑违禁词检测避开DOT/FOR等**）、制造地点=中国大陆（开面板→fill搜索"中国"→DOM click建议节点）
