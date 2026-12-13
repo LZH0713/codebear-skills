@@ -1,0 +1,12 @@
+{
+  "name": "lotmi-ozon-ops",
+  "version": "1.0.0",
+  "description": "Lotmi（Ozon Global）中国跨境卖家全链路冷启动、100分商品卡基建、价格指数精准翻绿、低风险搜索 CPC 与零预充评价破零，以及全后台静默巡检实战工作流。",
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

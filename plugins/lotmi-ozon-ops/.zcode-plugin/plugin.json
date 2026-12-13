@@ -1,0 +1,25 @@
+{
+  "name": "lotmi-ozon-ops",
+  "version": "1.0.0",
+  "description": "End-to-end Lotmi (Ozon Global) cross-border operations playbook: rFBS/GLS full-cost pricing & Ozon co-invest green-index math, 100-score Russian SEO/3:4 hero visuals/dual videos/CDN PDF unlock, Search-only CPC & zero-upfront review seeding, and silent browser-harness API auditing.",
+  "description_i18n": {
+    "en": "End-to-end Lotmi (Ozon Global) cross-border operations playbook: rFBS/GLS full-cost pricing & Ozon co-invest green-index math, 100-score Russian SEO/3:4 hero visuals/dual videos/CDN PDF unlock, Search-only CPC & zero-upfront review seeding, and silent browser-harness API auditing.",
+    "zh-CN": "Lotmi（Ozon Global）俄区跨境全链路实战运营：rFBS/GLS 核价与平台补贴翻绿、100 分俄语首图/3:4 双视频/PDF 镜像解锁、搜索专用 CPC 与零预充评价破零，以及全后台静默巡检与实时 API 速查。"
+  },
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills",
+  "keywords": [
+    "ecommerce",
+    "ozon",
+    "lotmi",
+    "cross-border",
+    "russia",
+    "operations"
+  ],
+  "skills": "skills"
+}

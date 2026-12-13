@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lotmi-ozon-ops",
+  "displayName": "Lotmi (Ozon Global) Ops",
+  "version": "1.0.0",
+  "description": "Lotmi（Ozon Global）中国跨境卖家全链路冷启动、100分商品卡基建、价格指数精准翻绿、低风险搜索 CPC 与零预充评价破零，以及全后台静默巡检实战工作流。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我算下这款产品上 Lotmi（rFBS + GLS）的全成本定价、Ozon 补贴后实付价和精准翻绿价",
+    "巡检我 Lotmi 店铺近 7 天的曝光、点击、真实加购、订单与全店价格指数变化",
+    "帮我把这批商品做成 Ozon 100 分商品卡（3:4 安全区俄语首图 + 双视频 + 俄语 PDF 解锁俄语说明）"
+  ],
+  "author": {
+    "name": "codebear",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}
