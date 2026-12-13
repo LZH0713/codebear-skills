@@ -1,0 +1,25 @@
+{
+  "name": "temu-store-audit",
+  "version": "1.0.0",
+  "description": "End-to-end read-only Temu cross-border full-custody store audit & diagnostic reporting workflow: multi-shop anti-mixup guards, V1-V5 tier factor & onboarding funnel forensics, pending bill/C-grade fulfillment/fund-limit audits, hot-SKU stockout & compliance-block cross-checks, 5x after-sales penalty & review diagnostics, 22-column sale-manage parsing, and P0/P1/P2 + 14-day Markdown reports.",
+  "description_i18n": {
+    "en": "End-to-end read-only Temu cross-border full-custody store audit & diagnostic reporting workflow: multi-shop anti-mixup guards, V1-V5 tier factor & onboarding funnel forensics, pending bill/C-grade fulfillment/fund-limit audits, hot-SKU stockout & compliance-block cross-checks, 5x after-sales penalty & review diagnostics, 22-column sale-manage parsing, and P0/P1/P2 + 14-day Markdown reports.",
+    "zh-CN": "Temu 跨境全托/多店全后台静默只读体检与诊断工作流：多店防串店隔离、V5 收入因子与上新漏斗拆解、履约账单/C级考核限制提现/资金冻结排查、热销款断货与欧盟合规禁售核验、5倍售后惩戒定位、22列精确解析与 P0/P1/P2 修复路线图报告。"
+  },
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills",
+  "keywords": [
+    "ecommerce",
+    "temu",
+    "store-audit",
+    "cross-border",
+    "compliance",
+    "operations"
+  ],
+  "skills": "skills"
+}

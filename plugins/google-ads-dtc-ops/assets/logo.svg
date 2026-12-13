@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="gaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="gaShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#gaBg)"/>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#gaShine)"/>
+  <!-- Rising ROAS bars -->
+  <rect x="28" y="76" width="14" height="22" rx="4" fill="#60A5FA"/>
+  <rect x="48" y="62" width="14" height="36" rx="4" fill="#34D399"/>
+  <rect x="68" y="46" width="14" height="52" rx="4" fill="#FBBF24"/>
+  <!-- Precision target / magnifying trend line -->
+  <path d="M28 64 L52 48 L72 34 L96 28" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 24 L98 27 L93 41" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shopping tag badge -->
+  <circle cx="93" cy="84" r="14" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M87 84 L91.5 88.5 L100 79.5" fill="none" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

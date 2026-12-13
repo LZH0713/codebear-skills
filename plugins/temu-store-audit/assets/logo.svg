@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7701"/>
+      <stop offset="100%" stop-color="#EA4C1D"/>
+    </linearGradient>
+    <linearGradient id="tmShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#tmBg)"/>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#tmShine)"/>
+  <!-- Diagnostic clipboard / report card frame -->
+  <rect x="33" y="31" width="62" height="68" rx="11" fill="none" stroke="#FFFFFF" stroke-width="5.5"/>
+  <!-- Top clip notch -->
+  <rect x="49" y="25" width="30" height="11" rx="5.5" fill="#FFFFFF"/>
+  <!-- Diagnostic heartbeat / ECG line -->
+  <polyline points="42,60 51,60 56,49 63,72 70,54 75,60 86,60" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Summary lines below chart -->
+  <line x1="44" y1="81" x2="72" y2="81" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="44" y1="89" x2="62" y2="89" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Health status badge -->
+  <circle cx="96" cy="34" r="10" fill="#22C55E" stroke="#FFFFFF" stroke-width="3.5"/>
+</svg>

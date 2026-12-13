@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="opsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="opsShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="haloGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#opsBg)"/>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#opsShine)"/>
+  <!-- Illuminated LED mirror outer halo -->
+  <circle cx="64" cy="54" r="24" fill="none" stroke="url(#haloGold)" stroke-width="4.5"/>
+  <!-- Inner mirror glass -->
+  <circle cx="64" cy="54" r="18.5" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Subtle glass diagonal reflection -->
+  <path d="M54 46 L61 39 M55 56 L68 43" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.72"/>
+  <!-- Growth curve inside mirror (ops & conversion) -->
+  <path d="M51 62 L59 56 L66 59 L75 48" fill="none" stroke="#FDE047" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mirror neck & pedestal base -->
+  <line x1="64" y1="78" x2="64" y2="92" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M46 94 Q64 89 82 94" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Sparkle badge -->
+  <path d="M96 24 L99 33 L108 36 L99 39 L96 48 L93 39 L84 36 L93 33 Z" fill="#FDE047"/>
+</svg>

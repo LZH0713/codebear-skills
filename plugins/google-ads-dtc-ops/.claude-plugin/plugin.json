@@ -1,0 +1,12 @@
+{
+  "name": "google-ads-dtc-ops",
+  "version": "1.0.0",
+  "description": "跨境独立站 Google Ads 与 GMC 全链路冷启动实战：账号隔离与 GMC 虚假陈述（Misrepresentation）复审解冻及 48–72h 稳定门禁、四象限官方选词与跨平台外溢品牌截流、五层共享否定词与零商标/防全大写 RSA、Standard Shopping 分层控价与防偏科排雷、GMT+8 双黄金档与电脑端调价、Clarity+服务器日志爬虫排伪、移动短屏转化改版与 $35/0加购止损及极限低价测真闭环。",
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

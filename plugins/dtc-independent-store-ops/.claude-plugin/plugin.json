@@ -1,0 +1,12 @@
+{
+  "name": "dtc-independent-store-ops",
+  "version": "1.0.0",
+  "description": "跨境美区独立站（镜子/家居/美妆硬件 DTC）从 0→1→首单→止血→转型全链路实战运营手册：涵盖实重核价与毛利生死线、WP/Woo+静态混合建站与移动端 CRO、PayPal 中国区/Stripe 香港主体收款过审、Google Ads/GMC/Meta 投流避坑、Klaviyo/SEO/Make 分发、服务器安全与日志脱水验真。",
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

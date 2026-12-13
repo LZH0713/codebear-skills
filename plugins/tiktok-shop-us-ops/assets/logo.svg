@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="tkAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25F4EE"/>
+      <stop offset="100%" stop-color="#FE2C55"/>
+    </linearGradient>
+    <linearGradient id="tkShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#tkBg)"/>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#tkShine)"/>
+  <!-- Shopping bag silhouette with dual-tone neon offset -->
+  <path d="M40 50 H86 L91 95 A7 7 0 0 1 84 103 H42 A7 7 0 0 1 35 95 Z" fill="none" stroke="#25F4EE" stroke-width="5" stroke-linejoin="round" transform="translate(-2.5,-1.5)"/>
+  <path d="M40 50 H86 L91 95 A7 7 0 0 1 84 103 H42 A7 7 0 0 1 35 95 Z" fill="none" stroke="#FE2C55" stroke-width="5" stroke-linejoin="round" transform="translate(2.5,1.5)"/>
+  <path d="M40 50 H86 L91 95 A7 7 0 0 1 84 103 H42 A7 7 0 0 1 35 95 Z" fill="#0F172A" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Bag handle -->
+  <path d="M51 50 V40 A13 13 0 0 1 77 40 V50" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Upward growth / play spark inside bag -->
+  <path d="M55 66 L76 76.5 L55 87 Z" fill="url(#tkAccent)"/>
+  <!-- Top right live pulse dot -->
+  <circle cx="96" cy="30" r="6" fill="#FE2C55"/>
+  <circle cx="96" cy="30" r="10" fill="none" stroke="#25F4EE" stroke-width="2" stroke-opacity="0.8"/>
+</svg>

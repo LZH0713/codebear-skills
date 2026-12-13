@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "temu-store-audit",
+  "displayName": "Temu Store Audit",
+  "version": "1.0.0",
+  "description": "Temu 跨境全托/多店卖家全后台静默只读体检与诊断报告工作流：多店防串店校验、首页四因子 V5 与上新漏斗拆解、履约账单/发货考核 C 级/资金限制排查、热销款合规禁售与断货核验、5 倍售后惩戒与评价口碑定位、销售管理 22 列精准解析，输出带 P0/P1/P2 分级、Mermaid 根因图、主力 SKU 矩阵与 14 天修复路线图的 Markdown 报告。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我给 Temu 全托店铺做一次全面只读体检，并输出带 P0/P1/P2 分级和 14 天修复计划的诊断报告",
+    "诊断我 Temu 店铺为什么排名靠后、被限制提现或资金冻结，查清热销款断货与合规禁售明细",
+    "全后台静默巡检 Temu 在售主力 SKU 的近 7/30 天销量、仓内可售天数、活动转化率和 5 倍售后风险"
+  ],
+  "author": {
+    "name": "codebear",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}
