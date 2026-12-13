@@ -13,7 +13,7 @@
   },
   "metadata": {
     "description": "Personal collection of custom Agent Skills by codebear",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -206,17 +206,17 @@
       "source": "./plugins/booknook-google-ads-ops"
     },
     {
-      "name": "dtc-independent-store-ops",
-      "displayName": "DTC Independent Store Ops",
+      "name": "led-mirror-dtc-ops",
+      "displayName": "LED Mirror DTC Store Ops",
       "displayName_i18n": {
-        "en": "DTC Independent Store Ops",
-        "zh-CN": "跨境独立站全链路运营实战"
+        "en": "LED Mirror DTC Store Ops",
+        "zh-CN": "LED 镜子独立站全链路运营"
       },
-      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/dtc-independent-store-ops/icon.png",
-      "description": "Battle-tested US cross-border DTC independent store operations playbook (distilled from an LED/magnifying mirror WooCommerce + Static storefront): real-weight unit economics, mobile-first CRO & Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
+      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/led-mirror-dtc-ops/icon.png",
+      "description": "Dedicated US cross-border DTC independent store operations playbook for LED Makeup & Magnifying Mirrors (wall-mounted cordless swing-arm, 1X/10X/30X tabletop, Hollywood vanity, and fogless shower mirrors): battery-channel real-weight pricing, WooCommerce + Static hybrid build & mobile CRO/Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems vs Zadro/Simplehuman/Fancii/Amazon, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
       "description_i18n": {
-        "en": "Battle-tested US cross-border DTC independent store operations playbook (distilled from an LED/magnifying mirror WooCommerce + Static storefront): real-weight unit economics, mobile-first CRO & Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
-        "zh-CN": "跨境美区独立站（镜子/家居/美妆硬件 DTC）从 0→1→首单→止血→转型全链路实战运营手册：实重核价、WP/Woo+静态建站与移动 CRO、PayPal/Stripe 收款、Google Ads/GMC/Meta 投流复盘、Klaviyo/SEO/Make 自动化、安全加固与日志脱水验真。"
+        "en": "Dedicated US cross-border DTC independent store operations playbook for LED Makeup & Magnifying Mirrors (wall-mounted cordless swing-arm, 1X/10X/30X tabletop, Hollywood vanity, and fogless shower mirrors): battery-channel real-weight pricing, WooCommerce + Static hybrid build & mobile CRO/Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems vs Zadro/Simplehuman/Fancii/Amazon, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
+        "zh-CN": "LED 镜子（LED 化妆镜 / 5000mAh 无线壁挂摇臂镜 / 1X·10X·30X 放大台镜 / 好莱坞镜 / 淋浴凑单镜）美区跨境独立站专属全链路实战运营手册：带电实重核价、WP/Woo+静态建站与移动 CRO、PayPal/Stripe 收款、Google Ads/GMC/Meta 投流与竞品复盘、Klaviyo/SEO/Make 自动化、安全加固与日志脱水验真。"
       },
       "version": "1.0.0",
       "author": {
@@ -228,15 +228,16 @@
       "repository": "https://github.com/LZH0713/codebear-skills",
       "category": "productivity",
       "keywords": [
-        "ecommerce",
+        "led-mirror",
+        "makeup-mirror",
+        "vanity-mirror",
         "dtc",
-        "independent-store",
         "woocommerce",
         "google-ads",
         "cro",
         "cross-border"
       ],
-      "source": "./plugins/dtc-independent-store-ops"
+      "source": "./plugins/led-mirror-dtc-ops"
     },
     {
       "name": "temu-store-audit",

@@ -1,0 +1,27 @@
+{
+  "name": "led-mirror-dtc-ops",
+  "version": "1.0.0",
+  "description": "Dedicated US cross-border DTC independent store operations playbook for LED Makeup & Magnifying Mirrors (wall-mounted cordless swing-arm, 1X/10X/30X tabletop, Hollywood vanity, and fogless shower mirrors): battery-channel real-weight pricing, WooCommerce + Static hybrid build & mobile CRO/Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems vs Zadro/Simplehuman/Fancii/Amazon, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
+  "description_i18n": {
+    "en": "Dedicated US cross-border DTC independent store operations playbook for LED Makeup & Magnifying Mirrors (wall-mounted cordless swing-arm, 1X/10X/30X tabletop, Hollywood vanity, and fogless shower mirrors): battery-channel real-weight pricing, WooCommerce + Static hybrid build & mobile CRO/Clarity forensics, PayPal CN / Stripe HK payments, Google Ads/GMC & Meta postmortems vs Zadro/Simplehuman/Fancii/Amazon, Klaviyo/SEO/GEO automation, Cloudflare WAF hardening, and server-log clean-funnel forensics.",
+    "zh-CN": "LED 镜子（LED 化妆镜 / 5000mAh 无线壁挂摇臂镜 / 1X·10X·30X 放大台镜 / 好莱坞镜 / 淋浴凑单镜）美区跨境独立站专属全链路实战运营手册：带电实重核价、WP/Woo+静态建站与移动 CRO、PayPal/Stripe 收款、Google Ads/GMC/Meta 投流与竞品复盘、Klaviyo/SEO/Make 自动化、安全加固与日志脱水验真。"
+  },
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills",
+  "keywords": [
+    "led-mirror",
+    "makeup-mirror",
+    "vanity-mirror",
+    "dtc",
+    "woocommerce",
+    "google-ads",
+    "cro",
+    "cross-border"
+  ],
+  "skills": "skills"
+}

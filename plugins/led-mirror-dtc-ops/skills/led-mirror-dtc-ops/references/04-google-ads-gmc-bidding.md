@@ -1,6 +1,6 @@
-# 04 · Google Ads、Merchant Center（GMC）与转化衡量实战手册
+# 04 · LED 镜子独立站：Google Ads、Merchant Center（GMC）与转化衡量实战手册
 
-> 提炼自日预算 `$5–$20` 小预算测款期 + 姐妹站 130 天 PMax 账本 + Standard Shopping 双黄金档 + 竞品 Search 实盘复盘。
+> 专属场景：美区 LED 化妆镜独立站日预算 `$5–$20` 小预算测款期 + 姐妹站 130 天 PMax 账本 + Standard Shopping（`wall_cordless_led` / `tabletop_led`）双黄金档 + Zadro/Simplehuman 竞品 Search 实盘复盘。
 
 ---
 

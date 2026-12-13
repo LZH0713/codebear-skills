@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "led-mirror-dtc-ops",
+  "displayName": "LED Mirror DTC Store Ops",
+  "version": "1.0.0",
+  "description": "LED 镜子（LED 化妆镜 / 5000mAh 无线壁挂摇臂镜 / 1X·10X·30X 放大台镜 / 好莱坞镜 / 淋浴凑单镜）美区跨境独立站从 0→1→首单→止血→路线 B 转型全链路实战运营手册：实重带电运费核价、WP/Woo+静态建站与移动 CRO、PayPal 中国区/Stripe 香港主体收款、Google Ads/GMC/Meta 投流与 Zadro·Simplehuman·Fancii 对标复盘、Klaviyo/SEO/Make 分发、安全加固与日志脱水验真。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "按 LED 化妆镜独立站核价模型核算这批壁挂/台式 LED 镜子的实重带电运费、建议售价与盈亏 ROAS 线",
+    "诊断我 LED 镜子独立站 Google Shopping 有点击但 0 加购的结构性原因，并对比 Zadro/Simplehuman/Amazon 白牌制定路线 B 方案",
+    "按 LED 镜子独立站标准排查我的 WooCommerce+静态站、PayPal/Stripe 收款、Cloudflare WAF 与 GMC 壁挂/台式分层 Feed 配置",
+    "用服务器原始日志给 LED 镜子独立站的广告流量与加购漏斗脱水验真，排查 Meta 审校机房与 Storebot 假加购"
+  ],
+  "author": {
+    "name": "codebear",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

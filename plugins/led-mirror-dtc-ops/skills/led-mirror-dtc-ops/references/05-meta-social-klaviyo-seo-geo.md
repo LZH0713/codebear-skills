@@ -1,6 +1,6 @@
-# 05 · Meta 防封与首投复盘、WhatsApp、Klaviyo、SEO/GEO 与视频产线
+# 05 · LED 镜子独立站：Meta 防封与首投复盘、WhatsApp、Klaviyo、SEO/GEO 与视频产线
 
-> 提炼自 FB 个人号封禁抢救、Meta 黑五高 CPM 止损复盘、Klaviyo 2026 API 排坑、WhatsApp Business 迁移、WP+Make 自动社媒分发与 AI 视频试点全实录。
+> 专属场景：美区 LED 化妆镜独立站 FB 个人号封禁抢救、Meta 黑五高 CPM 止损复盘、对标 Fancii 镜子广告钩子、Klaviyo 2026 API 排坑、WhatsApp Business 迁移、WP+Make 自动社媒分发与 AI 镜子视频试点全实录。
 
 ---
 

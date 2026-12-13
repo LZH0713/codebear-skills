@@ -1,6 +1,6 @@
-# 03 · 双通道收款过审、服务器安全加固、Cloudflare WAF 与邮件通道
+# 03 · LED 镜子独立站：双通道收款过审、服务器安全加固、Cloudflare WAF 与邮件通道
 
-> 提炼自 PayPal 中国区企业户 + Stripe 香港主体双通、fail2ban 两次断网事故、广告高峰 OOM 崩溃、Cloudflare 误杀 Googlebot 与 Resend 发信全链路实盘排障。
+> 专属场景：美区 LED 化妆镜独立站 PayPal 中国区企业户 + Stripe 香港主体双通、fail2ban 两次断网事故、广告高峰 OOM 崩溃、Cloudflare 误杀 Googlebot 与 Resend 发信全链路实盘排障。
 
 ---
 

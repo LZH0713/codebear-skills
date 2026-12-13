@@ -1,6 +1,6 @@
-# 02 · 混合建站架构、LCP/WebP 提速、移动 CRO 与评价合规
+# 02 · LED 镜子独立站：混合建站架构、LCP/WebP 提速、移动 CRO 与评价合规
 
-> 提炼自 WP/WooCommerce + 静态前台混合站从 `v1` 迭代至 `v26`、结合 PageSpeed / Lighthouse / Microsoft Clarity 逐帧录屏诊断的全量经验。
+> 专属场景：美区 LED 化妆镜 WP/WooCommerce + 静态前台混合站从 `v1` 迭代至 `v26`、结合 PageSpeed / Lighthouse / Microsoft Clarity 逐帧录屏诊断的全量实盘经验。
 
 ---
 
