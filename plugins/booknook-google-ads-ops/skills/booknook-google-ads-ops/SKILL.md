@@ -1,12 +1,26 @@
 ---
-name: google-ads-dtc-ops
-description: 跨境独立站（WooCommerce / Shopify / Shopline）Google Ads + Google Merchant Center（GMC）全链路冷启动实战、合规解封、精准选词截流、Standard Shopping 分层控价与漏斗止损工作流：涵盖账号隔离防规避连坐、GMC Misrepresentation 虚假陈述复审清雷（实盘 97h 解冻）与 48–72h 稳定门禁、目标国关键字规划师四象限选词与跨平台外溢品牌截流、五层共享否定词（含西语与日清词根）与零商标/防全大写 RSA、Standard Shopping SKU 偏科拆解与出价/已排除陷阱、GMT+8 双黄金档与电脑端调价、Clarity+服务器日志假加购/假报错排伪、移动短屏转化改版、Cloudflare 忽略 gclid 缓存与 KVM MTU 黑洞排查、$35/0加购统计学止损及低价排除法测真。凡用户要求"排查 GMC Misrepresentation / 复审解冻"、"分析 Google Ads 关键词与跨平台截流词"、"广告没曝光/高 CPC/0 加购诊断"、"优化 Standard Shopping 出价或否词"、"结合 Clarity/日志排查独立站投放转化卡点"时使用。
+name: booknook-google-ads-ops
+description: 书立（DIY Book Nook Kits / 微缩木质书架灯饰，1.1–1.5kg 直邮）跨境独立站 Google Ads + Google Merchant Center（GMC）专属冷启动实战、合规解封、精准选词截流、Standard Shopping 分层控价与漏斗止损工作流：涵盖账号隔离防规避连坐、书立 GMC Misrepresentation 虚假陈述复审清雷（实盘 97h 解冻）与 48–72h 稳定门禁、美区 Book Nook 四象限官方选词与 Rolife/Cutebee/Fifijoy/MiniCity 跨平台外溢品牌截流（拉黑 Tonecheer 天价防御词）、书立五层共享否定词（含西语与 BookTok IP/廉价连锁词）与零商标/防全大写 RSA、Standard Shopping 分层控价防单品偏科、GMT+8 双黄金档与电脑端调价、Clarity+服务器日志假加购/假报错排伪、书立移动短屏 CRO、Cloudflare 忽略 gclid 缓存与 KVM MTU 黑洞排查、$35/0加购统计学止损及 $39.90 极限低价测真。凡用户要求"运营/优化书立独立站 Google Ads"、"排查书立 GMC Misrepresentation / 复审解冻"、"查 Book Nook / 书立广告关键词与 Rolife/Cutebee/Fifijoy/Anavrin/Book Nook World 截流词"、"诊断书立广告没曝光/高 CPC/0 加购"、"优化书立 Standard Shopping 出价或否词"、"结合 Clarity/日志排查书立落地页转化卡点"时使用。
 ---
 
-# 跨境独立站 Google Ads & GMC 全链路冷启动实战 Skill
+# 书立（DIY Book Nook）跨境独立站 Google Ads & GMC 实战 Skill
 
-> **适用范围**：欧美跨境 DTC 独立站（日预算 `US$6 – US$60` 冷启动验证与精准放量期）。  
-> **核心原则**：**先保 GMC 账号合规与稳定再放量 · 先用数学算清最大可承受 CPC 再选渠道 · Shopping 视觉预筛优先于高价纯文字泛搜索 · 绝不轻信未去伪爬虫的后台报表 · 用小样本止损门禁锁住现金流**。
+> **适用产品与场景**：**木质 DIY 微缩书立 / 书架嵌景灯饰（DIY Book Nook Kits，直邮重量 `1.1–1.5kg` · 客单 `$39.90–$94.90` · 免费追踪直邮 `7–12` 工作日 · 标配镊子/打磨棒/暖光 LED + 30 天免费补件 · 不含胶水与 AAA 电池）** 欧美跨境 DTC 独立站（日预算 `US$6 – US$60` 冷启动验证与精准放量期）。  
+> **核心原则**：**先保 GMC 书立单一口价合规与稳定再放量 · 先算清书立单件 `$30–$32` 保本 CPA 天花板再选渠道 · Standard Shopping 带图带价预筛（`$0.28–$0.45`）优先于高价泛词 `book nook` 纯文字搜索（`$1.06+`） · 跨平台低价截流 Rolife/Cutebee/Fifijoy 绕开 Tonecheer/Anavrin 高价防御 · 绝不轻信未剥离爬虫的加购报表 · 用 `$35 / 0 ATC` 与 `$12` 低价排除法锁住现金流**。
+
+---
+
+## 书立赛道 Google 竞品格局与错位突围基线（7 大对标实测）
+
+| 书立竞品 | 主流价带 | 核心获客引擎 | 软肋与书立独立站错位打法 |
+| :--- | :---: | :--- | :--- |
+| **Rolife / Robotime** | `$35–$65` | TK Shop 海量寄样 + ASMR 短视频外溢 | `rolife book nook` 月搜 `1万–10万` 但 Google 高位 CPC 仅 **`$0.61`** → `C2/2C` 低价截胡（零商标文案），主推成人暗黑/京都系列 |
+| **Cutebee** | `$30–$50` | Amazon 评价飞轮（`$60–$75` 才免邮） | 多款缺工具、说明书偏弱；`cutebee book nook` 低位 CPC 仅 **`$0.23`** → `2C` 收割 |
+| **Fifijoy** | `$30–$85` | TK 猎奇爆款视频（**同比 `+900%`**） | 旺季直邮慢；`fifijoy book nook` 高位 CPC 仅 **`$0.58`** → `2C` 必投 + 对比长文承接 |
+| **MiniCity** | `$40–$65` | Amazon 图书馆爆款 + BookTok 外溢 | 缺日式街景与动态机械；`minicity book nook` `$0.35–$1.40` → 用古籍齿轮款+对比文截胡 |
+| **Book Nook World** | `$46–$179` | SEO `53.75%` + Google 全家桶 + 英澳加 `23.6%` | **Trustpilot 仅 `2.8–3.0/5`、补件收 `$20`、单品仅 3 条无图评** → `2A` 狙击 `reviews/legit/alternative` 词，文案猛打 `30-Day Free Spare Parts` |
+| **ANAVRIN** | `$75–$180` | Meta 映画短视频拉动 `81%` 自然搜 | Reddit 吐槽溢价太高、新手难拼；品牌主词 `$3.26–$5.02` 偏贵 → 仅保 `alternative` 词 + 用 `$56.90–$64.90` 京都街景半价平替 |
+| **Tonecheer / Make Market** | `$45–$80+` / `$20–$35` | Tonecheer 重金守品牌词；Make Market 线下连锁 | **`tonecheer` 高位 CPC `$51–$83` ⚠️ 永久拉黑加否**；`make market` 低价连锁入全局否定词 |
 
 ---
 

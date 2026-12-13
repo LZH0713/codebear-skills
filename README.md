@@ -10,8 +10,8 @@ Personal plugin marketplace & collection of custom Agent Skills.
 | [`viral-product-video`](plugins/viral-product-video/skills/viral-product-video/SKILL.md) | `1.1.0` | 跨品类商品真实推广视频与口播 UGC 全自动产线：同款爆款检索、逐秒抽帧与台词转写、Audio-First 单母带配音、多图锚定关键帧与对口型分镜质检、四轨混音精剪与三比例静图交付。 |
 | [`temu-miaoshou-listing`](plugins/temu-miaoshou-listing/skills/temu-miaoshou-listing/SKILL.md) | `1.1.0` | 通过妙手ERP自动化向Temu全托管店铺上品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。 |
 | [`lotmi-ozon-ops`](plugins/lotmi-ozon-ops/skills/lotmi-ozon-ops/SKILL.md) | `1.0.0` | Lotmi（Ozon Global）俄区跨境全链路实战运营：rFBS/GLS 实重核价与 Ozon 免费补贴翻绿、100 分俄语首图/原生 3:4 双视频/俄语 PDF 镜像解锁、搜索专用 CPC 与零预充评价破零，以及全后台静默巡检与实时 API 速查。 |
-| [`tiktok-shop-us-ops`](plugins/tiktok-shop-us-ops/skills/tiktok-shop-us-ops/SKILL.md) | `2.0.0` | 美区跨境 TikTok Shop 全链路实战运营：四段全成本核价与混合运费建模、考察期类目/物流排雷、前 38 字 SEO 与纯白底 9 图/0–2s 钩子、V2.0 精准零寄样达人引擎与 R2+Resend 二创闭环、非原创申诉与 0 播排障、Product GMV Max 真实 ROI 护栏及后台静默巡检。 |
-| [`google-ads-dtc-ops`](plugins/google-ads-dtc-ops/skills/google-ads-dtc-ops/SKILL.md) | `1.0.0` | 跨境独立站 Google Ads 与 GMC 全链路冷启动实战：GMC 虚假陈述 97h 解冻与冻结/稳定门禁、目标国四象限选词与跨平台品牌截流、五层共享否词与合规 RSA、Standard Shopping 分层控价防偏科、Clarity+日志爬虫排伪、移动短屏 CRO 与统计学止损测真闭环。 |
+| [`booknook-tiktok-shop-ops`](plugins/booknook-tiktok-shop-ops/skills/booknook-tiktok-shop-ops/SKILL.md) | `2.0.0` | 书立（DIY Book Nook）美区跨境 TikTok Shop 专属实战运营：2–5 lb 四段全成本核价与混合运费建模、考察期类目/物流/CPC 排雷、前 38 字 SEO 与纯白底 9 图/0–2s 亮灯钩子、BookTok/微缩 V2.0 精准零寄样达人引擎与 R2+Resend 二创闭环、非原创申诉与 0 播排障、Product GMV Max 真实 ROI 护栏及后台静默巡检。 |
+| [`booknook-google-ads-ops`](plugins/booknook-google-ads-ops/skills/booknook-google-ads-ops/SKILL.md) | `1.0.0` | 书立（DIY Book Nook）跨境独立站 Google Ads 与 GMC 专属冷启动实战：GMC 虚假陈述 97h 解冻与冻结/稳定门禁、美区 Book Nook 四象限选词与 Rolife/Cutebee/Fifijoy 跨平台外溢截流（拉黑 Tonecheer）、书立五层共享否词（含西语与 BookTok IP）与合规 RSA、Standard Shopping 分层控价防偏科、Clarity+日志爬虫排伪、移动短屏 CRO 与统计学止损测真闭环。 |
 | [`dtc-independent-store-ops`](plugins/dtc-independent-store-ops/skills/dtc-independent-store-ops/SKILL.md) | `1.0.0` | 跨境美区独立站（镜子/家居/美妆硬件 DTC）从 0→1→首单→止血→转型全链路实战运营手册：实重核价、WP/Woo+静态建站与移动 CRO、PayPal/Stripe 收款、Google Ads/GMC/Meta 投流复盘、Klaviyo/SEO/Make 分发、安全加固与日志脱水验真。 |
 | [`temu-store-audit`](plugins/temu-store-audit/skills/temu-store-audit/SKILL.md) | `1.0.0` | Temu 跨境全托/多店全后台静默只读体检与诊断工作流：多店防串店隔离、V5 收入因子与上新漏斗拆解、履约账单/C级限制提现/资金冻结排查、热销款断货与合规禁售核验、5倍售后惩戒定位、22列精确解析与 P0/P1/P2 修复路线图报告。 |
 
@@ -26,8 +26,8 @@ Personal plugin marketplace & collection of custom Agent Skills.
 │   ├── viral-product-video/icon.png
 │   ├── temu-miaoshou-listing/icon.png
 │   ├── lotmi-ozon-ops/icon.png
-│   ├── tiktok-shop-us-ops/icon.png
-│   ├── google-ads-dtc-ops/icon.png
+│   ├── booknook-tiktok-shop-ops/icon.png
+│   ├── booknook-google-ads-ops/icon.png
 │   ├── dtc-independent-store-ops/icon.png
 │   └── temu-store-audit/icon.png
 ├── README.md
@@ -63,21 +63,21 @@ Personal plugin marketplace & collection of custom Agent Skills.
     │   └── skills/lotmi-ozon-ops/
     │       ├── SKILL.md
     │       └── references/
-    ├── tiktok-shop-us-ops/
+    ├── booknook-tiktok-shop-ops/
     │   ├── .zcode-plugin/plugin.json
     │   ├── .claude-plugin/plugin.json
     │   ├── plugin.json
     │   ├── assets/logo.svg
-    │   └── skills/tiktok-shop-us-ops/
+    │   └── skills/booknook-tiktok-shop-ops/
     │       ├── SKILL.md
     │       ├── references/
     │       └── scripts/
-    ├── google-ads-dtc-ops/
+    ├── booknook-google-ads-ops/
     │   ├── .zcode-plugin/plugin.json
     │   ├── .claude-plugin/plugin.json
     │   ├── plugin.json
     │   ├── assets/logo.svg
-    │   └── skills/google-ads-dtc-ops/
+    │   └── skills/booknook-google-ads-ops/
     │       ├── SKILL.md
     │       └── references/
     ├── dtc-independent-store-ops/
@@ -111,8 +111,8 @@ Add `https://github.com/LZH0713/codebear-skills.git` (or `LZH0713/codebear-skill
 /plugin install viral-product-video@codebear-skills
 /plugin install temu-miaoshou-listing@codebear-skills
 /plugin install lotmi-ozon-ops@codebear-skills
-/plugin install tiktok-shop-us-ops@codebear-skills
-/plugin install google-ads-dtc-ops@codebear-skills
+/plugin install booknook-tiktok-shop-ops@codebear-skills
+/plugin install booknook-google-ads-ops@codebear-skills
 /plugin install dtc-independent-store-ops@codebear-skills
 /plugin install temu-store-audit@codebear-skills
 ```

@@ -1,4 +1,4 @@
-# 四象限选词、跨平台品牌截流、五层共享否定词与 Standard Shopping 精细操盘手册
+# 书立（DIY Book Nook）四象限选词、跨平台品牌截流、五层共享否定词与 Standard Shopping 精细操盘手册
 
 ---
 

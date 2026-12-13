@@ -1,4 +1,4 @@
-# 账号隔离、GMC `Misrepresentation` 复审解冻（97h 实战）与冻结期纪律手册
+# 书立（DIY Book Nook）账号隔离、GMC `Misrepresentation` 复审解冻（97h 实战）与冻结期纪律手册
 
 ---
 

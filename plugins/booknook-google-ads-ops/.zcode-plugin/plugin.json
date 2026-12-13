@@ -1,0 +1,25 @@
+{
+  "name": "booknook-google-ads-ops",
+  "version": "1.0.0",
+  "description": "Dedicated DTC Google Ads & GMC cold-start operations playbook for DIY Book Nook Kits (书立): GMC Misrepresentation 97h reinstatement & freeze/stabilization discipline, US Book Nook 4-quadrant Keyword Planner & Rolife/Cutebee/Fifijoy/MiniCity cross-platform spillover arbitrage (blacklisting Tonecheer), 5-layer Book Nook negative defense (including Spanish & BookTok IPs), Standard Shopping tiered bidding & SKU-cannibalization fixes, Clarity + server-log bot forensics, mobile short-viewport CRO, and $35/0-ATC stop-loss governance.",
+  "description_i18n": {
+    "en": "Dedicated DTC Google Ads & GMC cold-start operations playbook for DIY Book Nook Kits (书立): GMC Misrepresentation 97h reinstatement & freeze/stabilization discipline, US Book Nook 4-quadrant Keyword Planner & Rolife/Cutebee/Fifijoy/MiniCity cross-platform spillover arbitrage (blacklisting Tonecheer), 5-layer Book Nook negative defense (including Spanish & BookTok IPs), Standard Shopping tiered bidding & SKU-cannibalization fixes, Clarity + server-log bot forensics, mobile short-viewport CRO, and $35/0-ATC stop-loss governance.",
+    "zh-CN": "书立（DIY Book Nook Kits / 微缩书架灯饰）跨境独立站 Google Ads 与 GMC 专属冷启动实战：GMC 虚假陈述 97h 解冻与冻结/稳定门禁、美区 Book Nook 四象限选词与 Rolife/Cutebee/Fifijoy 跨平台外溢截流、书立五层共享否词与合规 RSA、Standard Shopping 分层控价防偏科、Clarity+日志爬虫排伪与统计学止损测真闭环。"
+  },
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills",
+  "keywords": [
+    "book-nook",
+    "diy-miniature",
+    "google-ads",
+    "gmc",
+    "google-shopping",
+    "dtc"
+  ],
+  "skills": "skills"
+}

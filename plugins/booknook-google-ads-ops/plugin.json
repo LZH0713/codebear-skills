@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "booknook-google-ads-ops",
+  "displayName": "Book Nook Google Ads & GMC Ops",
+  "version": "1.0.0",
+  "description": "书立（DIY Book Nook Kits / 微缩书架灯饰）跨境独立站 Google Ads 与 GMC 专属冷启动实战：书立 GMC Misrepresentation 虚假陈述 97h 解冻与冻结/稳定门禁、美区 Book Nook 四象限官方选词与 Rolife/Cutebee/Fifijoy/MiniCity 跨平台外溢品牌截流（避坑 Tonecheer 天价词）、书立五层共享否定词（含西语与 BookTok IP 词）与零商标/防全大写 RSA、Standard Shopping 分层控价防偏科、Clarity+日志爬虫排伪、书立移动短屏 CRO 与 $35/0加购止损及 $39.90 极限测真闭环。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "排查书立独立站 GMC Misrepresentation 拒审原因并执行 97h 复审清雷与冻结期零泄漏扩品",
+    "按书立四象限选词法拉取美区 Book Nook / Rolife / Cutebee / Fifijoy 截流词与五层共享否定词",
+    "诊断书立 Google Ads 高 CPC/0 加购问题并配置 Standard Shopping 分层出价、防单品偏科与 $35 止损",
+    "用 Clarity 与服务器日志过滤书立站假加购爬虫并优化移动端首屏货架与节后礼卡转化"
+  ],
+  "author": {
+    "name": "codebear",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

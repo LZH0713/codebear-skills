@@ -1,12 +1,24 @@
 ---
-name: tiktok-shop-us-ops
-description: 美区跨境 TikTok Shop（US Cross-Border Seller Center + 关联官方/渠道号）全链路冷启动、防坑上架、Shop Tab SEO 与视觉/钩子优化、V2.0 精准零寄样达人扩邀、非原创扣分申诉与0播排障、Product GMV Max 真实 ROI 护栏及后台静默巡检实战工作流：涵盖四段全成本核价、运费佣金乘数与 Hybrid V2/轻货尖刀单品包邮、考察期物流/类目受限与叠券防穿仓、移动端前38字零截断 SEO 与纯白底9图、AI搜索OFF+四项硬筛+商品卡IM达人引擎、R2无水印二创防查重素材站+Resend发信、Unoriginal Content(-8分)签章申诉与机房IP/Web挂车0播排查、Product GMV Max 合并 ROI 防虚高与海运CBT降维路径。凡用户要求"运营/诊断美国 TikTok Shop"、"TK Shop 核价/包邮/叠券排雷"、"优化 TK 商城标题/白底图/商品优化工具/商详视频"、"零寄样找美区达人/发商品卡IM/建R2素材站"、"处理 TK 非原创扣分申诉或视频0播"、"测算 GMV Max 盈亏 ROI"、"巡检 TK 流量/订单/达人/健康分"时使用。
+name: booknook-tiktok-shop-ops
+description: 书立（DIY Book Nook Kits / 微缩木质书架灯饰，780g–1920g / 2–5 lb）美区跨境 TikTok Shop 专属全链路冷启动、防坑上架、Shop Tab SEO 与视觉/钩子优化、V2.0 精准零寄样达人扩邀、非原创扣分申诉与 0 播排障、Product GMV Max 真实 ROI 护栏及后台静默巡检实战工作流：涵盖书立四段全成本核价、运费佣金乘数与 Hybrid V2/2 lb 轻货单品包邮、考察期物流/类目受限与叠券防穿仓、移动端前 38 字零截断 SEO（Book Nook + 机关 + LED）与纯白底 9 图（清假书/AI幼童/CPC/IP 雷）、BookTok/微缩手账 AI 搜索 OFF+四项硬筛+商品卡 IM 达人引擎、R2 无水印二创防查重素材站+Resend 发信、Unoriginal Content(-8 分) 签章申诉与机房 IP/Web 挂车 0 播排查、书立虚拟仓 GMV Max 合并 ROI 防虚高与海运 CBT 降维路径。凡用户要求"运营/诊断书立美区 TikTok Shop"、"书立 TK 核价/包邮/叠券排雷"、"优化书立 TK 商城标题/白底图/商品优化工具/商详视频"、"零寄样找书立/BookTok/微缩达人发商品卡 IM"、"处理书立 TK 非原创扣分申诉或视频 0 播"、"测算书立 GMV Max 盈亏 ROI"、"巡检书立 TK 流量/订单/达人/健康分"时使用。
 ---
 
-# 美国跨境 TikTok Shop 全链路实战与巡检 Skill
+# 书立（DIY Book Nook）美区跨境 TikTok Shop 全链路实战与巡检 Skill
 
-> **适用范围**：美国跨境 TikTok Shop 卖家后台（`https://seller.us.tiktokshopglobalselling.com/?shop_region=US`）+ 关联官方/渠道 TikTok 账号（`tiktok.com` / TikTok Studio）。  
-> **核心原则**：**先算清四段硬成本再定价 · 先排物流/类目/叠券雷再开售 · 先靠 38 字 SEO + 纯白底 + 0 寄样 KOC 破冷启 · 绝不盲投虚拟仓低 ROI GMV Max · 严防搬运复剪扣分与机房 IP 暗池 · 全后台零抢焦点自动化运营**。
+> **适用产品与渠道**：**木质 DIY 微缩书立 / 书架嵌景灯饰（DIY Book Nook Kits，2.5mm 激光预切木板 · 暖光 LED · 彩盒 `32×22×7 cm` · 打包重 `780g–1920g` / `2–5 lb` · `Ages 14+` 成人手工）**；美区跨境 TikTok Shop 卖家后台（`https://seller.us.tiktokshopglobalselling.com/?shop_region=US`）+ 关联官方/渠道号（`tiktok.com` / TikTok Studio）。  
+> **核心原则**：**先算清书立 2–5 lb 四段硬成本再定价 · 先排虚拟仓物流/类目/CPC/叠券雷再开售 · 先靠 38 字 `Book Nook + 机关 + LED` SEO + 纯白底 + BookTok/微缩 0 寄样 KOC 破冷启 · 绝不盲投虚拟仓低 ROI GMV Max · 严防工厂复剪搬运扣分与机房 IP 暗池 · 全后台零抢焦点自动化运营**。
+
+---
+
+## 书立产品专属属性与 5 大差异化抢量楔子（先定产品盘，再打流量战）
+
+- **书立货盘与天然雷区**：典型单件打包 `2 lb`（780–900g，日式街景/新手入门款）、`3 lb`（950–1320g，主力图书馆/圣诞/奇幻/科幻）、`4–5 lb`（1500–1920g，维多利亚侦探/埃及全罩重货）；**航空禁寄胶水与 `2× AAA` 电池必须全站前置声明**（防 85% 书立 1 星差评）；定位锁死 **`微缩模型 / 家居装饰`（`Ages 14+`）**，严禁碰儿童玩具 CPC 红线。
+- **美区书立五大竞品错位楔子**（对标 `Rolife` / `Cutebee` / `Tonecheer` / `MiniCity` / `Anavrin` / 同源铺货店）：
+  1. **硬核物理机关降维打静态通货**：前 38 字与首图/前 2s 视频强打 **发条八音盒（`Music Box`）、旋转发光齿轮（`Spin Gear`）、5 面全透明亚克力展示罩（`Acrylic Case`）、光学彩虹棱镜（`Prism`）、可推拉木门（`Sliding Door`）**，跳出 `$25–$35` 静态木片低价红海；
+  2. **半价京都一条街 + 满 `$78` 任选 2 件合包免邮**：用 `$37.99–$48.99` 日式街景半价收割被 `Anavrin`（`$95–$120`）种草但嫌贵的买家，引导买 2 件合装 `4–5 lb` 单箱立省第 2 张面单；
+  3. **硬核男客桌搭蓝海**：用 `Cyberpunk Sci-Fi`、埃及金字塔全罩、维多利亚侦探街避开 90% 少女粉嫩书店红海，拿下高毛利 `Gift for Him` 蓝海；
+  4. **四季礼赠无缝接力**：12/12 圣诞截单后立刻撤“圣诞前必达”，切 **新年戒手机疗愈（New Year Screen-Free Reset）→ 情人节情侣双件拼装（His & Hers Date Night）→ 母亲节植物花房**；
+  5. **18% VIP 高佣（`$8–$12/单`，为竞品 `1.6×–2.6×`）+ 0 寄样 B-Roll**：专挖发过 `Rolife/Cutebee/Tonecheer/MiniCity` 的腰尾部 BookTok/微缩 KOC，已有书架成品可直接 15s 换链免 5 小时重拼！
 
 ---
 

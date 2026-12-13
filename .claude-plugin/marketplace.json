@@ -13,7 +13,7 @@
   },
   "metadata": {
     "description": "Personal collection of custom Agent Skills by codebear",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -142,17 +142,17 @@
       "source": "./plugins/lotmi-ozon-ops"
     },
     {
-      "name": "tiktok-shop-us-ops",
-      "displayName": "TikTok Shop US Ops",
+      "name": "booknook-tiktok-shop-ops",
+      "displayName": "Book Nook TikTok Shop US Ops",
       "displayName_i18n": {
-        "en": "TikTok Shop US Ops",
-        "zh-CN": "美区 TikTok Shop 全链路运营"
+        "en": "Book Nook TikTok Shop US Ops",
+        "zh-CN": "书立美区 TikTok Shop 运营"
       },
-      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/tiktok-shop-us-ops/icon.png",
-      "description": "End-to-end US Cross-Border TikTok Shop operations playbook: 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category traps, 38-char mobile SEO & white-hero/0-2s hook optimization, V2.0 zero-sample precision KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, Product GMV Max true ROI guardrails, and background-isolated daily automation.",
+      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/booknook-tiktok-shop-ops/icon.png",
+      "description": "Dedicated US Cross-Border TikTok Shop operations playbook for DIY Book Nook Kits (书立): 2–5 lb 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category & CPC compliance traps, 38-char Book Nook + LED/mechanism SEO & clean white-hero 9-image / 0–2s light-up hook optimization, V2.0 zero-sample BookTok/miniature KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, and Product GMV Max true ROI guardrails.",
       "description_i18n": {
-        "en": "End-to-end US Cross-Border TikTok Shop operations playbook: 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category traps, 38-char mobile SEO & white-hero/0-2s hook optimization, V2.0 zero-sample precision KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, Product GMV Max true ROI guardrails, and background-isolated daily automation.",
-        "zh-CN": "美区跨境 TikTok Shop 全链路实战运营：四段全成本核价与混合运费建模、考察期类目/物流排雷、移动端前38字 SEO 与白底9图/0–2s 钩子升级、V2.0 精准零寄样达人扩邀与 R2+Resend 素材闭环、非原创扣分申诉与0播排障、Product GMV Max 真实 ROI 护栏与全后台零抢窗自动巡检。"
+        "en": "Dedicated US Cross-Border TikTok Shop operations playbook for DIY Book Nook Kits (书立): 2–5 lb 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category & CPC compliance traps, 38-char Book Nook + LED/mechanism SEO & clean white-hero 9-image / 0–2s light-up hook optimization, V2.0 zero-sample BookTok/miniature KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, and Product GMV Max true ROI guardrails.",
+        "zh-CN": "书立（DIY Book Nook Kits / 微缩书架灯饰）美区跨境 TikTok Shop 专属全链路实战运营：2–5 lb 四段全成本核价与混合运费建模、虚拟仓物流/类目与 CPC 排雷、前38字 SEO 与白底9图/0–2s 亮灯钩子、BookTok/微缩 V2.0 精准零寄样达人引擎、非原创申诉与0播排障及 Product GMV Max 真实 ROI 护栏。"
       },
       "version": "2.0.0",
       "author": {
@@ -164,27 +164,27 @@
       "repository": "https://github.com/LZH0713/codebear-skills",
       "category": "productivity",
       "keywords": [
+        "book-nook",
+        "diy-miniature",
         "tiktok-shop",
-        "ecommerce",
         "us-cross-border",
         "affiliate",
-        "gmv-max",
-        "operations"
+        "gmv-max"
       ],
-      "source": "./plugins/tiktok-shop-us-ops"
+      "source": "./plugins/booknook-tiktok-shop-ops"
     },
     {
-      "name": "google-ads-dtc-ops",
-      "displayName": "Google Ads & GMC DTC Ops",
+      "name": "booknook-google-ads-ops",
+      "displayName": "Book Nook Google Ads & GMC Ops",
       "displayName_i18n": {
-        "en": "Google Ads & GMC DTC Ops",
-        "zh-CN": "跨境独立站 Google Ads 与 GMC 运营"
+        "en": "Book Nook Google Ads & GMC Ops",
+        "zh-CN": "书立独立站 Google Ads 与 GMC 运营"
       },
-      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/google-ads-dtc-ops/icon.png",
-      "description": "End-to-end DTC Google Ads & Merchant Center (GMC) cold-start operations playbook: GMC Misrepresentation forensics & freeze/stabilization discipline, 4-quadrant Keyword Planner & cross-platform brand spillover arbitrage, 5-layer negative defense & compliant RSA copy, Standard Shopping tiered bidding & SKU-cannibalization fixes, GMT+8 dual golden-window & desktop bidding, Clarity + server-log bot/fake-ATC forensics, mobile short-viewport CRO, and statistical $35/0-ATC stop-loss governance.",
+      "icon": "https://raw.githubusercontent.com/LZH0713/codebear-skills/main/assets/booknook-google-ads-ops/icon.png",
+      "description": "Dedicated DTC Google Ads & GMC cold-start operations playbook for DIY Book Nook Kits (书立): GMC Misrepresentation 97h reinstatement & freeze/stabilization discipline, US Book Nook 4-quadrant Keyword Planner & Rolife/Cutebee/Fifijoy/MiniCity cross-platform spillover arbitrage (blacklisting Tonecheer), 5-layer Book Nook negative defense (including Spanish & BookTok IPs), Standard Shopping tiered bidding & SKU-cannibalization fixes, Clarity + server-log bot forensics, mobile short-viewport CRO, and $35/0-ATC stop-loss governance.",
       "description_i18n": {
-        "en": "End-to-end DTC Google Ads & Merchant Center (GMC) cold-start operations playbook: GMC Misrepresentation forensics & freeze/stabilization discipline, 4-quadrant Keyword Planner & cross-platform brand spillover arbitrage, 5-layer negative defense & compliant RSA copy, Standard Shopping tiered bidding & SKU-cannibalization fixes, GMT+8 dual golden-window & desktop bidding, Clarity + server-log bot/fake-ATC forensics, mobile short-viewport CRO, and statistical $35/0-ATC stop-loss governance.",
-        "zh-CN": "跨境独立站 Google Ads 与 GMC 全链路冷启动实战：账号隔离与 GMC 虚假陈述复审解冻、四象限官方选词与跨平台外溢品牌截流、五层共享否定词与合规 RSA、Standard Shopping 分层控价防偏科、双黄金档与电脑端调价、Clarity+服务器日志爬虫排伪、移动转化改版与统计学止损闭环。"
+        "en": "Dedicated DTC Google Ads & GMC cold-start operations playbook for DIY Book Nook Kits (书立): GMC Misrepresentation 97h reinstatement & freeze/stabilization discipline, US Book Nook 4-quadrant Keyword Planner & Rolife/Cutebee/Fifijoy/MiniCity cross-platform spillover arbitrage (blacklisting Tonecheer), 5-layer Book Nook negative defense (including Spanish & BookTok IPs), Standard Shopping tiered bidding & SKU-cannibalization fixes, Clarity + server-log bot forensics, mobile short-viewport CRO, and $35/0-ATC stop-loss governance.",
+        "zh-CN": "书立（DIY Book Nook Kits / 微缩书架灯饰）跨境独立站 Google Ads 与 GMC 专属冷启动实战：GMC 虚假陈述 97h 解冻与冻结/稳定门禁、美区 Book Nook 四象限选词与 Rolife/Cutebee/Fifijoy 跨平台外溢截流、书立五层共享否词与合规 RSA、Standard Shopping 分层控价防偏科、Clarity+日志爬虫排伪与统计学止损测真闭环。"
       },
       "version": "1.0.0",
       "author": {
@@ -196,14 +196,14 @@
       "repository": "https://github.com/LZH0713/codebear-skills",
       "category": "productivity",
       "keywords": [
+        "book-nook",
+        "diy-miniature",
         "google-ads",
         "gmc",
         "google-shopping",
-        "ecommerce",
-        "dtc",
-        "cro"
+        "dtc"
       ],
-      "source": "./plugins/google-ads-dtc-ops"
+      "source": "./plugins/booknook-google-ads-ops"
     },
     {
       "name": "dtc-independent-store-ops",

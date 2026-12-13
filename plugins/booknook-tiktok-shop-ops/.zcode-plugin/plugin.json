@@ -1,0 +1,25 @@
+{
+  "name": "booknook-tiktok-shop-ops",
+  "version": "2.0.0",
+  "description": "Dedicated US Cross-Border TikTok Shop operations playbook for DIY Book Nook Kits (书立): 2–5 lb 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category & CPC compliance traps, 38-char Book Nook + LED/mechanism SEO & clean white-hero 9-image / 0–2s light-up hook optimization, V2.0 zero-sample BookTok/miniature KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, and Product GMV Max true ROI guardrails.",
+  "description_i18n": {
+    "en": "Dedicated US Cross-Border TikTok Shop operations playbook for DIY Book Nook Kits (书立): 2–5 lb 4-stage landed-cost pricing & Hybrid shipping math, probation logistics/category & CPC compliance traps, 38-char Book Nook + LED/mechanism SEO & clean white-hero 9-image / 0–2s light-up hook optimization, V2.0 zero-sample BookTok/miniature KOC affiliate engine with R2+Resend B-Roll delivery, Unoriginal Content appeals & 0-view diagnostics, and Product GMV Max true ROI guardrails.",
+    "zh-CN": "书立（DIY Book Nook Kits / 微缩书架灯饰）美区跨境 TikTok Shop 专属全链路实战运营：2–5 lb 四段全成本核价与混合运费建模、虚拟仓物流/类目与 CPC 排雷、前38字 SEO 与白底9图/0–2s 亮灯钩子、BookTok/微缩 V2.0 精准零寄样达人引擎、非原创申诉与0播排障及 Product GMV Max 真实 ROI 护栏。"
+  },
+  "author": {
+    "name": "codebear",
+    "email": "zhihongleung@foxmail.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills",
+  "keywords": [
+    "book-nook",
+    "diy-miniature",
+    "tiktok-shop",
+    "us-cross-border",
+    "affiliate",
+    "gmv-max"
+  ],
+  "skills": "skills"
+}
