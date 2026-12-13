@@ -1,0 +1,170 @@
+{
+  "campaign": "lottoware-8in-extendable-spoken-v1",
+  "sku": "169",
+  "product_name": "LOTTOWARE 8\" Lighted Tabletop Makeup Mirror (Extendable)",
+  "color_locked": "Rose Gold",
+  "spoken_mode": "hybrid_ugc",
+  "voiceover": {
+    "provider": "edge",
+    "language": "en",
+    "voice": "en-US-AvaMultilingualNeural",
+    "rate": "+6%",
+    "pitch": "+0Hz",
+    "gap_ms": 140,
+    "lead_in_ms": 80,
+    "tail_pad_ms": 180,
+    "target_lufs": -16,
+    "instructions": "Warm, relatable young American UGC creator, conversational TikTok pacing"
+  },
+  "assembly": {
+    "output": "final/ad_lottoware_8in_extendable_spoken_916.mp4",
+    "hero_image": "assets/keyframes/K2_extend.png",
+    "subtitle_y": 1380,
+    "subtitle_size": 52,
+    "bgm": "",
+    "bgm_volume": 0.24,
+    "vo_volume": 1.0,
+    "sfx_volume": 0.36,
+    "cta_card": {
+      "duration_s": 2.6,
+      "title": "LOTTOWARE 8\" Extendable LED Mirror",
+      "price": "$61.99",
+      "promo": "15% OFF FIRST ORDER · CODE: WELCOME15",
+      "policy": "Free US Shipping $49+  |  30-Day Returns  |  2-Year Warranty",
+      "y_bottom": 1480
+    }
+  },
+  "keyframes": [
+    {
+      "id": "K0_character",
+      "size": "9:16",
+      "ref_images": [
+        "assets/src/img_4.jpg"
+      ],
+      "prompt": "Natural sunlit modern US bedroom vanity portrait of a friendly 26-year-old woman in a cozy cream knit sweater, natural minimal makeup, warm authentic UGC iPhone aesthetic, soft morning window light, no text, no watermark."
+    },
+    {
+      "id": "K1_hook_ugc",
+      "size": "9:16",
+      "ref_images": [
+        "assets/keyframes/K0_character.png",
+        "assets/src/img_1.jpg"
+      ],
+      "prompt": "Authentic UGC medium close-up, the woman from image 1 sitting at a clean marble vanity table facing the camera with a relatable slightly frustrated expression, beside her on the right stands the EXACT rose gold 8-inch round lighted tabletop makeup mirror from image 2 on its weighted round base with vertical pole, knurled collar, circular ring LED and single bottom-center touch power icon, dim indoor lighting before the mirror light is on, realistic physical scale (8-inch mirror diameter about face height), no text, no watermark."
+    },
+    {
+      "id": "K2_extend",
+      "size": "9:16",
+      "ref_images": [
+        "assets/keyframes/K1_hook_ugc.png",
+        "assets/src/img_1.jpg"
+      ],
+      "prompt": "KEEP THE EXACT SAME room, cream knit sweater, marble vanity and window light from image 1. Close-up three-quarter view of the woman's hand twisting the knurled collar on the vertical pole of the EXACT rose gold 8-inch lighted tabletop mirror from image 2 to smoothly raise the mirror stand upward to eye level, ring LED glowing softly in natural daylight white, realistic hands and metal reflection, no extra hands, no text, no watermark."
+    },
+    {
+      "id": "K3_three_lights",
+      "size": "9:16",
+      "ref_images": [
+        "assets/keyframes/K2_extend.png",
+        "assets/src/img_1.jpg"
+      ],
+      "prompt": "KEEP THE EXACT SAME marble vanity and background from image 1. Tight three-quarter product-and-reflection shot of the rose gold 8-inch round LED tabletop mirror from image 2 extended at eye level; her fingertip gently taps the single circular touch icon at the bottom center of the mirror glass, luminous ring LED evenly illuminating her face in the reflection, no text, no watermark."
+    },
+    {
+      "id": "K4_cordless_lift",
+      "size": "9:16",
+      "ref_images": [
+        "assets/keyframes/K2_extend.png",
+        "assets/src/img_3.jpg"
+      ],
+      "prompt": "KEEP THE EXACT SAME woman and room palette. Bright clean lifestyle view showing the rose gold 8-inch cordless lighted tabletop mirror with NO power cord anywhere on the marble vanity, lifted effortlessly by its slender rose gold stand toward a sunlit window, warm luxury US home aesthetic, no text, no watermark."
+    },
+    {
+      "id": "K5_hero_outro",
+      "size": "9:16",
+      "ref_images": [
+        "assets/src/img_3.jpg",
+        "assets/src/img_1.jpg"
+      ],
+      "prompt": "Clean elevated hero composition of the rose gold 8-inch lighted tabletop makeup mirror from image 2 standing centered in the upper-middle third of a sunlit marble vanity with generous clean space in the lower third for pricing overlay, circular LED glowing crisp natural light, cordless base, no text, no watermark."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "lip_sync": true,
+      "duration": 5,
+      "keyframe": "assets/keyframes/K1_hook_ugc.png",
+      "spoken_text": "Stop hunching over your counter just to do your eyeliner.",
+      "subtitle_chunks": [
+        "Stop hunching over your counter",
+        "just to do your eyeliner."
+      ],
+      "claims_basis": "FAQ: 'The 8-inch tabletop mirror extends toward you for close-up work, so you do not have to lean in.'",
+      "transition_out": "black",
+      "sfx": "none",
+      "grade": "brightness=-0.03:saturation=0.90",
+      "prompt": "Natural UGC selfie-style handheld camera, the woman speaks directly to camera with relatable expression and subtle natural head movement, glancing briefly toward the rose gold 8-inch tabletop mirror beside her. Mirror stays completely solid and undistorted on the marble counter. Single continuous motion, no text, no watermark."
+    },
+    {
+      "id": "S2",
+      "lip_sync": false,
+      "duration": 5,
+      "keyframe": "assets/keyframes/K2_extend.png",
+      "spoken_text": "It extends from fifteen to twenty inches, right to eye level.",
+      "subtitle_chunks": [
+        "Extends from 15\" to 20\"",
+        "right to eye level."
+      ],
+      "claims_basis": "Details: 'The extendable stand adjusts from 15 to 20 inches to match your seat and setup.'",
+      "transition_out": "hard",
+      "sfx": "slide",
+      "prompt": "Smooth slow push-in as her hand gently raises the telescoping rose gold vertical stand upward through the knurled collar to eye height while the ring LED stays bright and stable. Single continuous motion, no text, no watermark."
+    },
+    {
+      "id": "S3",
+      "lip_sync": false,
+      "duration": 5,
+      "keyframe": "assets/keyframes/K3_three_lights.png",
+      "spoken_text": "Tap for warm, natural, or cool light, and hold to dim.",
+      "subtitle_chunks": [
+        "Warm, natural, or cool light",
+        "tap & hold to dim."
+      ],
+      "claims_basis": "Specs & Details: '3000-6000 K, adjustable (warm / natural / cool)' + 'short-press to switch scenes, long-press to fine-tune brightness.'",
+      "transition_out": "flash",
+      "sfx": "click",
+      "prompt": "Static tripod close-up as her index finger lightly touches the single bottom-center touch sensor on the mirror glass, smoothly shifting the LED ring from warm golden glow to crisp natural daylight and cool white. Mirror frame and touch icon stay sharp and undistorted. Single continuous motion, no text, no watermark."
+    },
+    {
+      "id": "S4",
+      "lip_sync": false,
+      "duration": 5,
+      "keyframe": "assets/keyframes/K4_cordless_lift.png",
+      "spoken_text": "Completely cordless with up to eight hours of battery per charge.",
+      "subtitle_chunks": [
+        "100% cordless",
+        "up to 8 hours per charge."
+      ],
+      "claims_basis": "Specs: '5000 mAh rechargeable battery, Runtime: 8 hours per charge, Power Source: Rechargeable (cordless).'",
+      "transition_out": "hard",
+      "sfx": "glow",
+      "prompt": "Gentle tracking shot following her hand effortlessly lifting the cordless rose gold mirror by its stand and setting it neatly on the sunlit vanity with zero cables visible. Single continuous motion, no text, no watermark."
+    },
+    {
+      "id": "S5",
+      "lip_sync": false,
+      "duration": 5,
+      "keyframe": "assets/keyframes/K5_hero_outro.png",
+      "spoken_text": "Upgrade your vanity today with free US shipping.",
+      "subtitle_chunks": [
+        "Upgrade your vanity today"
+      ],
+      "claims_basis": "FAQ: 'Free US shipping on orders over $49, 30-day returns, and a 2-year warranty.' Price $61.99-$66.99.",
+      "transition_out": "hard",
+      "sfx": "none",
+      "tail_pad_ms": 500,
+      "prompt": "Slow luxury studio push-in on the glowing rose gold 8-inch extendable LED mirror centered in the upper-middle frame on the sunlit marble vanity, soft glistening metallic rim highlight, clean lower third kept uncluttered. Single continuous motion, no text, no watermark."
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "name": "viral-product-video",
-  "version": "1.0.0",
-  "description": "End-to-end viral product video production pipeline: viral reference discovery, frame-by-frame breakdown, multi-image anchored keyframes, video QA, and final Reels/Shorts delivery.",
+  "version": "1.1.0",
+  "description": "End-to-end viral product & spoken UGC video production pipeline: viral discovery, transcript pacing, audio-first voiceover, lip-sync & anchored keyframes, voice-priority mixing, and Reels/Shorts delivery.",
   "description_i18n": {
-    "en": "End-to-end viral product video production pipeline: viral reference discovery, frame-by-frame breakdown, multi-image anchored keyframes, video QA, and final Reels/Shorts delivery.",
-    "zh-CN": "跨品类商品真实推广视频全自动产线：爆款检索拆解、多图锚定关键帧与分镜视频质检、精剪成片交付。"
+    "en": "End-to-end viral product & spoken UGC video production pipeline: viral discovery, transcript pacing, audio-first voiceover, lip-sync & anchored keyframes, voice-priority mixing, and Reels/Shorts delivery.",
+    "zh-CN": "跨品类商品真实推广视频与口播 UGC 全自动产线：爆款检索与台词转写、单母带口播配音、对口型分镜质检与四轨混音精剪交付。"
   },
   "author": {
     "name": "codebear",
