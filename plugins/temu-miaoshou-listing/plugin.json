@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "temu-miaoshou-listing",
+  "displayName": "Temu Miaoshou Listing",
+  "version": "1.0.0",
+  "description": "通过妙手ERP (erp.91miaoshou.com) 自动化向Temu全托管店铺上品/发布商品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用妙手ERP把这只1688货源商品上架到Temu全托管店铺",
+    "按定价规则核算这个商品的供货价并发布到指定店铺",
+    "修复发布失败的外包装死链图片并重新发布"
+  ],
+  "author": {
+    "name": "codebear",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}

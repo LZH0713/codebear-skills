@@ -1,0 +1,12 @@
+{
+  "name": "temu-miaoshou-listing",
+  "version": "1.0.0",
+  "description": "通过妙手ERP (erp.91miaoshou.com) 自动化向Temu全托管店铺上品/发布商品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。",
+  "author": {
+    "name": "codebear",
+    "email": "LZH0713@users.noreply.github.com",
+    "url": "https://github.com/LZH0713"
+  },
+  "homepage": "https://github.com/LZH0713/codebear-skills",
+  "repository": "https://github.com/LZH0713/codebear-skills"
+}
