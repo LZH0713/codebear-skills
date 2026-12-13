@@ -1,6 +1,6 @@
 {
   "name": "temu-miaoshou-listing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Automated Temu fully-managed store listing via Miaoshou ERP: collect-box targeting, required-field filling, image compliance checks, supply-price rules, SKU control, per-shop publishing, and publish-failure repair.",
   "description_i18n": {
     "en": "Automated Temu fully-managed store listing via Miaoshou ERP: collect-box targeting, required-field filling, image compliance checks, supply-price rules, SKU control, per-shop publishing, and publish-failure repair.",

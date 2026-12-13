@@ -13,7 +13,7 @@
   },
   "metadata": {
     "description": "Personal collection of custom Agent Skills by codebear",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -91,7 +91,7 @@
         "en": "Automated Temu fully-managed store listing via Miaoshou ERP: collect-box targeting, required-field filling, image compliance checks, supply-price rules, SKU control, per-shop publishing, and publish-failure repair.",
         "zh-CN": "通过妙手ERP自动化向Temu全托管店铺上品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。"
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "codebear",
         "email": "LZH0713@users.noreply.github.com",

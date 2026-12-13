@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "temu-miaoshou-listing",
   "displayName": "Temu Miaoshou Listing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "通过妙手ERP (erp.91miaoshou.com) 自动化向Temu全托管店铺上品/发布商品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

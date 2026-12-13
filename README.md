@@ -8,7 +8,7 @@ Personal plugin marketplace & collection of custom Agent Skills.
 | --- | --- | --- |
 | [`viral-product-images`](plugins/viral-product-images/skills/viral-product-images/SKILL.md) | `1.0.0` | 欧美市场爆款产品图全自动产线：跨品类独立站 PDP 黄金 7 图 + Meta 高转化投流静图，底图与极简排版分离，无缝衔接视频产线。 |
 | [`viral-product-video`](plugins/viral-product-video/skills/viral-product-video/SKILL.md) | `1.0.0` | 跨品类商品真实推广视频全自动产线：同款爆款检索、逐秒抽帧拆解、多图锚定关键帧与分镜视频质检、精剪成片与三比例静图交付。 |
-| [`temu-miaoshou-listing`](plugins/temu-miaoshou-listing/skills/temu-miaoshou-listing/SKILL.md) | `1.0.0` | 通过妙手ERP自动化向Temu全托管店铺上品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。 |
+| [`temu-miaoshou-listing`](plugins/temu-miaoshou-listing/skills/temu-miaoshou-listing/SKILL.md) | `1.1.0` | 通过妙手ERP自动化向Temu全托管店铺上品：采集箱定位、必填项填写、图片合规检查、供货价定价规则、SKU控制、按店铺发布与发布失败修复。 |
 
 ## Directory Structure
 
